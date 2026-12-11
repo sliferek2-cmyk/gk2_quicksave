@@ -1,5 +1,10 @@
 # Historia zmian
 
+## Wydzielenie backupu ZIP
+
+- Skrypt `Backup_GK2_ZIP.cmd` przeniesiono bez zmian do [gk2_backupzip](https://github.com/sliferek2-cmyk/gk2_backupzip). Zgodność potwierdzono przez porównanie skrótów Git i treści.
+- Usunięto z bieżącej gałęzi duplikat skryptu ZIP, pozostawiając historię Git, kopię zapisów oraz pełny backup bez kompresji.
+
 ## Rozdzielenie projektu
 
 - Samodzielny QuickSave v2 nie zmienia wody. V1 zachowano historycznie.

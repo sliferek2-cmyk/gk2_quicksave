@@ -25,7 +25,7 @@ Jeśli potrzebujesz również poprawki wody, uruchom generator z `gk2_water_fix`
 - `scripts/Monitor-GK2.ps1`: monitor F5. Rozpoznaje samodzielne v2 i wariant połączony.
 - `scripts/Backup-GK2.ps1`: kopia zapisów i ustawień.
 - `scripts/Backup_GK2.cmd`: pełna kopia gry bez kompresji.
-- `scripts/Backup_GK2_ZIP.cmd`: pełna kopia gry i zapisów w ZIP, z kontrolą SHA-256. Skopiuj na pulpit i uruchom przed aktualizacją, po zamknięciu gry i GOG Galaxy. Backup trafia do `D:\GK2_Backups`; ścieżki można edytować. Kopia na tym samym dysku nie chroni przed awarią dysku. Skrypty Windows nie były uruchamiane testowo w naszym środowisku.
+- [gk2_backupzip](https://github.com/sliferek2-cmyk/gk2_backupzip): pełna kopia gry i zapisów w ZIP z kontrolą SHA-256, rozwijana w osobnym repozytorium. Pobierz stamtąd `Backup_GK2_ZIP.cmd`, skopiuj na pulpit i uruchom przed aktualizacją po zamknięciu gry i GOG Galaxy. Kopia na tym samym dysku nie chroni przed awarią dysku. Skrypty Windows nie były uruchamiane testowo w naszym środowisku.
 
 ## Status testów
 
