@@ -1,0 +1,18 @@
+# Proprietary game files and local outputs: never commit
+*.dll
+*.bundle
+*.assets
+*.bin
+*.dat
+*.info
+*.exe
+*.zip
+*.7z
+*.log
+GK2_Diagnostyka_F5_*.txt
+build/
+input/
+private/
+__pycache__/
+*.py[cod]
+.env
